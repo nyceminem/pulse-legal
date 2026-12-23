@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse - Privacy Policy</title>
+<style>
+:root{--bg:#0e0f13;--panel:#16181f;--line:#272a35;--text:#e4e6ec;--dim:#9aa0ae;--accent:#8fa8ff;--warn:#e0b25c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:1.25rem 1.1rem 4rem}
+.draft{background:var(--panel);border:1px solid var(--warn);border-radius:8px;color:var(--warn);padding:.7rem .9rem;font-size:.92rem;margin:0 0 1.5rem}
+h1{font-size:1.9rem;line-height:1.2;margin:.2rem 0 .3rem}
+h2{font-size:1.2rem;margin:2rem 0 .4rem;padding-top:1rem;border-top:1px solid var(--line)}
+p,li{margin:.5rem 0}
+ul{padding-left:1.2rem}
+.meta{color:var(--dim);font-size:.92rem;margin:0}
+a{color:var(--accent)}
+code{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:0 .3rem;font-size:.9em}
+.fill{background:#2a2414;color:var(--warn);padding:0 .3rem;border-radius:4px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:.5rem .55rem}
+th{color:var(--dim);font-weight:600}
+nav{margin:0 0 1rem;font-size:.92rem}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="terms.html">Terms of Service</a></nav>
+<h1>Pulse Privacy Policy</h1>
+<p class="meta">Starts on: December 23, 2026</p>
+
+<h2>1. Who is responsible</h2>
+<p>Pulse is an independent bot run by its creator under the name "Pulse". For questions about your data, write to us in <a href="https://discord.gg/exsgrC2VTy">the Pulse Support server on Discord</a>.</p>
+<p>Pulse is a Discord bot with a web player (the "Activity") that opens inside Discord. It keeps its data in one database on the machine that runs it. It does not use advertising or analytics services, and it does not sell data. That machine is the creator's own computer, in the United States.</p>
+
+<h2>2. What Pulse stores, why, and for how long</h2>
+<p>Pulse identifies people only by their Discord user id and servers by their Discord server id. It does not store the text of Discord messages, and it does not store your email, Discord access token or password. Where a "Delete" column says "player", the action is in the Activity (the web player); "command" means a Discord slash command.</p>
+<div class="tablewrap">
+<table>
+<tr><th>What</th><th>Why</th><th>How long</th><th>Who sees it</th><th>Delete</th></tr>
+<tr><td><strong>Listening history</strong>: for each song played, the server, the person who queued it, the song's details (title, artist, cover link and similar), when, and how long it was heard</td><td>Your <code>/history view</code>, Home statistics, weekly Wrapped, and For You</td><td>Until you delete it. Pulse has no automatic expiry for history (see section 9)</td><td>You, in private. Server Wrapped and Home totals show a server's top songs, artists and most active DJs; plays of people who opted out are left out of Wrapped</td><td><code>/history clear</code> deletes all your plays in every server, plus your For You data. <code>/history opt-out stop:true</code> stops recording</td></tr>
+<tr><td><strong>Your settings</strong>: whether history is recorded, and your preferred music source</td><td>To apply your choices</td><td>Until the database is cleaned by the operator</td><td>Only Pulse</td><td>Turn history back on with <code>/history opt-out stop:false</code>. No command removes the row (see section 9)</td></tr>
+<tr><td><strong>Liked songs</strong>: song details and when you liked them</td><td>Your Liked Songs list, and For You</td><td>Until you unlike the song (limit 300)</td><td>You. Others only if you publish your Liked Songs as a playlist</td><td>Unlike in the player</td></tr>
+<tr><td><strong>Playlists</strong>: name, songs, who added each, your Discord id, your display name at the time you created it, dates, play counts. Playlist pictures are not uploaded: they are made from the covers of the playlist's songs</td><td>To keep and share playlists (up to 25 per person)</td><td>Until you delete the playlist</td><td>You. If you publish a playlist, anyone using the Activity in any server can see it with your display name, play it and copy it</td><td>Unpublish or delete in the player. Deleting removes its songs, reports and play records. Copies other people already made stay with them</td></tr>
+<tr><td><strong>Playlist plays</strong>: playlist, person, day</td><td>"Most played" counts, one per person per day</td><td>About one to two days</td><td>Only Pulse</td><td>Removed automatically</td></tr>
+<tr><td><strong>Reports and posting records</strong>: who reported which playlist, the reporter's server, the reason text, and a short log of posts and reports; posting bans</td><td>Keeping the worldwide board safe, and limiting spam</td><td>Reports last as long as the playlist. Short logs about two days. A posting ban lasts until a Pulse admin lifts it</td><td>Pulse admins</td><td>Deleting a playlist deletes its reports. No command removes a ban or your own reports (see section 9)</td></tr>
+<tr><td><strong>Followed artists</strong>: artists you follow, your time-zone offset, whether new-release messages are on or you stopped them, which releases you opened</td><td>Home shelf and new-release messages</td><td>Until you unfollow. An artist nobody follows is removed after 7 days; notes about sent messages after 3 days</td><td>You</td><td>Unfollow in the player. The Stop button on a release message turns messages off</td></tr>
+<tr><td><strong>New-release messages</strong>: Pulse sends you a Discord direct message from the bot</td><td>To tell you a followed artist has new music</td><td>The message stays in your Discord until you delete it</td><td>You</td><td>Press Stop on the message, or unfollow</td></tr>
+<tr><td><strong>For You taste</strong>: a list of artist and song keys you picked, liked, skipped or marked "less like this"; made-for-you song lists; songs shown to you lately; and your On/Off switches</td><td>To suggest songs and playlists that fit what you like</td><td>Picks and likes one year; hidden artists 90 days; your own early skips 180 days; songs Pulse chose for you 90 days; "less like this" until you start over; made lists about 8 days; songs shown lately 14 days</td><td>You. A "Common Ground" list for a voice channel is built only when at least 3 people there are counted in, shows artists they share, and is held in memory for 6 hours</td><td>"Start over" in the For You page, or <code>/history clear</code>. A switch lets you leave Common Ground</td></tr>
+<tr><td><strong>For You totals</strong>: daily counts of songs started, finished, liked and skipped per list type. They contain no person</td><td>To see whether For You works</td><td>400 days</td><td>Only Pulse</td><td>Cannot name a person, so no person-level delete</td></tr>
+<tr><td><strong>Saved equaliser sounds</strong>: name, colour and settings in slots</td><td>To keep your sounds</td><td>Until you remove them</td><td>Other people in the Activity of the same server may see a sound's name</td><td>Remove in the player</td></tr>
+<tr><td><strong>Server settings</strong>: volume, repeat, autoplay, crossfade, equaliser, AutoMix, DJ role id, the player message and channel ids, and Home occasion setting</td><td>To restore the player after a restart</td><td>Until the database is cleaned by the operator</td><td>Server members, through the player</td><td>Reset by changing the setting. Not removed when the bot leaves a server (see section 9)</td></tr>
+<tr><td><strong>The queue</strong> of each server: the songs waiting and who asked for each</td><td>To continue after a restart</td><td>Until the queue is cleared or stopped</td><td>People in that server</td><td><code>/queue clear</code>, or stop the player</td></tr>
+<tr><td><strong>Premium records</strong>: trial start and end per server, person and server owner (to allow one trial each); servers' last known Premium state; supporter DJ choices</td><td>To run trials and Premium fairly</td><td>Kept without a set end date</td><td>Pulse admins</td><td>No self-service delete, because the records exist to stop repeat trials (see section 9)</td></tr>
+<tr><td><strong>Song analysis</strong>: loudness and beat details of a song, by source and song id</td><td>AutoMix</td><td>Until the database is cleaned</td><td>Only Pulse</td><td>Names no person</td></tr>
+</table>
+</div>
+
+<h2>3. Signing in to the player</h2>
+<p>When you open the Activity, Discord asks you to allow it. Pulse requests only the "identify" permission: your Discord user id and display name. Pulse sends the code Discord gives to Discord's API to read that, then checks with Discord that you really are in that server's voice channel. It then keeps a session in the server's memory, not in the database, which expires after 1 hour. Your display name is stored only when you create or publish a playlist.</p>
+
+<h2>4. Outside services and what is sent to them</h2>
+<p>Requests to these services are made by Pulse's server, not by your device. Pulse does not send your Discord id or display name to them. The service sees the address of the machine that runs Pulse and the details below.</p>
+<ul>
+<li><strong>YouTube</strong> (through a local audio tool): a search made from a song's title and artist, to find a recording to play, and video ids. For the music-video background, the matching video file is downloaded to Pulse's machine and shown to you from there. Which video belongs to which song, and which songs have none, is kept in files with song names only, for up to 30 days (14 days for songs with none), and no person.</li>
+<li><strong>LRCLIB</strong>: title, artist, album and length of the playing song, for synced lyrics.</li>
+<li><strong>NetEase Cloud Music</strong>: artist, title and length, for word-timed lyrics.</li>
+<li><strong>MusicBrainz</strong> and <strong>Wikidata</strong>: artist and song names, for the Credits tab.</li>
+<li><strong>Deezer</strong> and <strong>iTunes Search</strong>: song, album and artist names or ids, to find songs, covers, artists, new releases and similar music for Home, For You and following.</li>
+<li><strong>Spotify, Apple Music, SoundCloud, Last.fm, Jamendo, Audius, Internet Archive</strong>: when a link from them is pasted, or when a search is made, the link or search words go to them; Last.fm is used only if the operator has set it up, for similar songs.</li>
+<li><strong>Internet radio stations and direct audio links</strong>: Pulse connects to the stream's address to play it, so that site sees Pulse's server.</li>
+<li><strong>Cover pictures</strong> are fetched from the music services' picture servers by Pulse, so your device does not contact them.</li>
+<li><strong>Discord</strong>: everything you do in Discord is also governed by Discord's Privacy Policy. Pulse reads from Discord who has a Premium subscription, and may read your voice channel and server membership while you use Pulse.</li>
+</ul>
+<p>The player is delivered inside Discord, through Discord's own proxy and then through ngrok, a service that connects the internet to Pulse's computer. Discord and ngrok handle those connections and may keep their own technical records, such as addresses and times, under their own privacy policies.</p>
+
+<h2>5. Logs</h2>
+<p>Pulse writes a running log of what it does, to help find faults. The log can include Discord user and server ids (for example when the player is opened), command names, timings, and song titles, artists and search words in some fault reports. Pulse is built never to log passwords, tokens, secrets or links with keys. Pulse has no automatic log expiry; old logs are deleted by hand. Only the creator of Pulse can read them.</p>
+
+<h2>6. Sharing</h2>
+<p>Pulse does not sell or give your data to anyone, other than the outside services and Discord described above, and what you choose to publish. Where the law requires, we may disclose data to authorities. If someone else ever takes over Pulse, we will announce it before any data moves.</p>
+
+<h2>7. Your choices and how to use them</h2>
+<ul>
+<li>See your history: <code>/history view</code> (your most recent 10 plays, private to you).</li>
+<li>Delete your history and your For You data: <code>/history clear</code>.</li>
+<li>Stop or resume recording: <code>/history opt-out</code>.</li>
+<li>Delete or unpublish playlists, unlike songs, unfollow artists, remove saved sounds, start over with For You: in the player.</li>
+<li>Other requests, such as a copy of your data or deletion that is not listed here: ask in <a href="https://discord.gg/exsgrC2VTy">the Pulse Support server on Discord</a>. Do not post private details in a public channel. We answer by hand, within 30 days. Depending on where you live, the law may give you more rights, such as seeing, correcting or deleting your data, or complaining to your data protection authority.</li>
+</ul>
+
+<h2>8. Age, security and changes</h2>
+<p>You must meet Discord's minimum age. The data is kept on one machine and protected with the operator's own measures; no system is perfectly secure. We may change this policy and will update the date above. Important changes are announced in the news channel of the support server.</p>
+
+<h2>9. What cannot be deleted yet</h2>
+<p>To be accurate, these are the things this version of Pulse cannot do on request, and we will fix or handle them by hand: history is not deleted automatically after a time; there is no one command to delete everything about you; your preference row, a posting ban, reports you made, and trial records cannot be deleted by you; and server settings are not removed when the bot leaves a server.</p>
+</main>
+</body>
+</html>
